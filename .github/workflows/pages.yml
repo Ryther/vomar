@@ -13,7 +13,7 @@ jobs:
         with: {python-version: '3.13.12'}
       - run: python -m pip install --require-hashes -r requirements-dev.lock
       - run: mkdocs build --strict
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with: {path: _test/site}
   deploy:
     needs: build
